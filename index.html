@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soham Vazirani | AI and data science</title>
+  <meta name="description" content="Soham Vazirani studies Data Science, Mathematics and Economics at UW–Madison. He builds AI agents and the tools that test whether they can be trusted.">
+  <meta name="theme-color" content="#1f2458">
+  <meta property="og:title" content="Soham Vazirani">
+  <meta property="og:description" content="Data Science, Math and Economics at UW–Madison. AI agents, AI safety testing, and data science research.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="nav-name" href="#top">Soham Vazirani</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="nav-resume" href="Soham_Vazirani_Resume.pdf">Resume</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <svg class="stars" viewBox="0 0 1600 500" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
+        <g fill="#fff">
+          <circle cx="120" cy="60" r="1.4"/><circle cx="260" cy="140" r="1"/><circle cx="410" cy="40" r="1.6"/>
+          <circle cx="530" cy="190" r="1"/><circle cx="660" cy="90" r="1.2"/><circle cx="930" cy="50" r="1.5"/>
+          <circle cx="1040" cy="160" r="1"/><circle cx="1180" cy="70" r="1.3"/><circle cx="1320" cy="130" r="1"/>
+          <circle cx="1470" cy="45" r="1.6"/><circle cx="1540" cy="210" r="1"/><circle cx="70" cy="230" r="1"/>
+          <circle cx="330" cy="260" r=".9"/><circle cx="790" cy="30" r="1.1"/><circle cx="1260" cy="250" r=".9"/>
+          <circle cx="1400" cy="300" r=".8"/><circle cx="190" cy="330" r=".8"/><circle cx="880" cy="240" r=".8"/>
+        </g>
+      </svg>
+
+      <div class="hero-inner">
+        <!-- To add a photo later: replace this div with
+             <img class="avatar" src="photo.jpg" alt="Soham Vazirani" width="104" height="104"> -->
+        <div class="avatar avatar-initials" aria-hidden="true">SV</div>
+
+        <h1 id="hero-title">Hi, I'm Soham</h1>
+        <p class="pitch">I study Data Science, Math and Economics at UW–Madison. I build AI agents and the tools that test whether they can be trusted.</p>
+        <p class="status"><span class="lamp" aria-hidden="true"></span>Looking for Summer 2027 internships in AI, data and ML</p>
+
+        <div class="actions">
+          <a class="btn btn-solid" href="Soham_Vazirani_Resume.pdf">Download resume</a>
+          <a class="btn btn-glass" href="mailto:sohamvazirani@gmail.com">Email</a>
+          <a class="btn btn-glass" href="https://github.com/svazirani" rel="me">GitHub</a>
+          <a class="btn btn-glass" href="https://www.linkedin.com/in/soham-vazirani/" rel="me">LinkedIn</a>
+        </div>
+      </div>
+
+<!-- SKYLINE:START -->
+<svg class="skyline" viewBox="0 -20 1600 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="sunglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffe3b3" stop-opacity=".85"/>
+      <stop offset=".35" stop-color="#f7b987" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f7b987" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e7a493"/>
+      <stop offset=".3" stop-color="#9b73a9"/>
+      <stop offset=".7" stop-color="#433f82"/>
+      <stop offset="1" stop-color="#262a5e"/>
+    </linearGradient>
+    <clipPath id="lake"><rect x="0" y="262" width="1600" height="158"/></clipPath>
+  </defs>
+  <circle cx="1130" cy="248" r="170" fill="url(#sunglow)"/>
+  <circle cx="1130" cy="248" r="34" fill="#ffe6bb"/>
+  <path d="M0 262 C180 238 360 232 560 246 S 900 240 1100 236 S 1450 230 1600 244 L1600 262 Z" fill="#7b5f9e" opacity=".55"/>
+  <g id="city">
+<rect x="300" y="170" width="33" height="92" fill="#3a3473"/>
+<rect x="333" y="208" width="31" height="54" fill="#3a3473"/>
+<rect x="367" y="225" width="20" height="37" fill="#3a3473"/>
+<rect x="391" y="216" width="26" height="46" fill="#3a3473"/>
+<rect x="423" y="215" width="35" height="47" fill="#3a3473"/>
+<rect x="462" y="197" width="38" height="65" fill="#3a3473"/>
+<rect x="501" y="229" width="40" height="33" fill="#3a3473"/>
+<rect x="547" y="172" width="36" height="90" fill="#3a3473"/>
+<rect x="584" y="194" width="25" height="68" fill="#3a3473"/>
+<rect x="610" y="202" width="40" height="60" fill="#3a3473"/>
+<rect x="650" y="182" width="37" height="80" fill="#3a3473"/>
+<rect x="690" y="228" width="30" height="34" fill="#3a3473"/>
+<rect x="720" y="228" width="21" height="34" fill="#3a3473"/>
+<rect x="745" y="228" width="26" height="34" fill="#3a3473"/>
+<rect x="774" y="228" width="20" height="34" fill="#3a3473"/>
+<rect x="798" y="232" width="29" height="30" fill="#3a3473"/>
+<rect x="829" y="228" width="35" height="34" fill="#3a3473"/>
+<rect x="865" y="228" width="38" height="34" fill="#3a3473"/>
+<rect x="908" y="191" width="27" height="71" fill="#3a3473"/>
+<rect x="938" y="217" width="19" height="45" fill="#3a3473"/>
+<rect x="958" y="179" width="31" height="83" fill="#3a3473"/>
+<rect x="994" y="201" width="23" height="61" fill="#3a3473"/>
+<rect x="1018" y="208" width="36" height="54" fill="#3a3473"/>
+<rect x="1055" y="180" width="40" height="82" fill="#3a3473"/>
+<rect x="1095" y="218" width="30" height="44" fill="#3a3473"/>
+<rect x="1130" y="222" width="19" height="40" fill="#3a3473"/>
+<rect x="1151" y="230" width="26" height="32" fill="#3a3473"/>
+<rect x="1180" y="201" width="26" height="61" fill="#3a3473"/>
+<rect x="1212" y="177" width="21" height="85" fill="#3a3473"/>
+<rect x="1235" y="184" width="31" height="78" fill="#3a3473"/>
+<rect x="1268" y="186" width="29" height="76" fill="#3a3473"/>
+<rect x="1302" y="226" width="35" height="36" fill="#3a3473"/>
+<rect x="470" y="215" width="31" height="47" fill="#221e4c"/>
+<rect x="506" y="219" width="33" height="43" fill="#221e4c"/>
+<rect x="540" y="228" width="29" height="34" fill="#221e4c"/>
+<rect x="569" y="198" width="25" height="64" fill="#221e4c"/>
+<rect x="596" y="194" width="24" height="68" fill="#221e4c"/>
+<rect x="1000" y="218" width="32" height="44" fill="#221e4c"/>
+<rect x="1033" y="211" width="34" height="51" fill="#221e4c"/>
+<rect x="1068" y="196" width="31" height="66" fill="#221e4c"/>
+<rect x="1104" y="221" width="31" height="41" fill="#221e4c"/>
+<g transform="translate(800 262) scale(.8) translate(-800 -262)"><rect x="610" y="214" width="380" height="48" fill="#17153a"/><rect x="660" y="196" width="280" height="22" fill="#17153a"/><path d="M730 196 L800 176 L870 196 Z" fill="#17153a"/><rect x="754" y="146" width="92" height="34" fill="#17153a"/><rect x="762" y="112" width="76" height="36" fill="#17153a"/><path d="M760 114 C760 70 782 46 800 42 C818 46 840 70 840 114 Z" fill="#17153a"/><rect x="792" y="26" width="16" height="18" fill="#17153a"/><path d="M791 27 Q800 15 809 27 Z" fill="#17153a"/><rect x="798.5" y="4" width="3" height="13" fill="#17153a"/><circle cx="800" cy="4" r="2.4" fill="#17153a"/></g>
+<circle cx="-10" cy="250" r="18" fill="#1a1940"/>
+<path d="M-10 218 l-12.6 28.8 h25.2 Z" fill="#1a1940"/>
+<circle cx="3" cy="250" r="18" fill="#1a1940"/>
+<path d="M3 218 l-12.6 28.8 h25.2 Z" fill="#1a1940"/>
+<circle cx="19" cy="253" r="15" fill="#1a1940"/>
+<circle cx="37" cy="259" r="9" fill="#1a1940"/>
+<circle cx="57" cy="255" r="13" fill="#1a1940"/>
+<path d="M57 228 l-9.1 20.8 h18.2 Z" fill="#1a1940"/>
+<circle cx="75" cy="254" r="14" fill="#1a1940"/>
+<circle cx="92" cy="252" r="16" fill="#1a1940"/>
+<path d="M92 222 l-11.2 25.6 h22.4 Z" fill="#1a1940"/>
+<circle cx="103" cy="253" r="15" fill="#1a1940"/>
+<circle cx="113" cy="250" r="18" fill="#1a1940"/>
+<path d="M113 218 l-12.6 28.8 h25.2 Z" fill="#1a1940"/>
+<circle cx="131" cy="250" r="18" fill="#1a1940"/>
+<path d="M131 218 l-12.6 28.8 h25.2 Z" fill="#1a1940"/>
+<circle cx="142" cy="255" r="13" fill="#1a1940"/>
+<path d="M142 228 l-9.1 20.8 h18.2 Z" fill="#1a1940"/>
+<circle cx="153" cy="253" r="15" fill="#1a1940"/>
+<path d="M153 224 l-10.5 24.0 h21.0 Z" fill="#1a1940"/>
+<circle cx="164" cy="251" r="17" fill="#1a1940"/>
+<path d="M164 220 l-11.9 27.2 h23.8 Z" fill="#1a1940"/>
+<circle cx="177" cy="254" r="14" fill="#1a1940"/>
+<path d="M177 226 l-9.8 22.4 h19.6 Z" fill="#1a1940"/>
+<circle cx="192" cy="252" r="16" fill="#1a1940"/>
+<circle cx="210" cy="254" r="14" fill="#1a1940"/>
+<path d="M210 226 l-9.8 22.4 h19.6 Z" fill="#1a1940"/>
+<circle cx="221" cy="259" r="9" fill="#1a1940"/>
+<path d="M221 236 l-6.3 14.4 h12.6 Z" fill="#1a1940"/>
+<circle cx="239" cy="257" r="11" fill="#1a1940"/>
+<path d="M239 232 l-7.7 17.6 h15.4 Z" fill="#1a1940"/>
+<circle cx="258" cy="252" r="16" fill="#1a1940"/>
+<circle cx="276" cy="259" r="9" fill="#1a1940"/>
+<circle cx="295" cy="253" r="15" fill="#1a1940"/>
+<path d="M295 224 l-10.5 24.0 h21.0 Z" fill="#1a1940"/>
+<circle cx="315" cy="254" r="14" fill="#1a1940"/>
+<circle cx="332" cy="255" r="13" fill="#1a1940"/>
+<path d="M332 228 l-9.1 20.8 h18.2 Z" fill="#1a1940"/>
+<circle cx="347" cy="258" r="10" fill="#1a1940"/>
+<path d="M347 234 l-7.0 16.0 h14.0 Z" fill="#1a1940"/>
+<circle cx="357" cy="256" r="12" fill="#1a1940"/>
+<circle cx="373" cy="254" r="14" fill="#1a1940"/>
+<circle cx="390" cy="251" r="17" fill="#1a1940"/>
+<circle cx="410" cy="250" r="18" fill="#1a1940"/>
+<circle cx="430" cy="255" r="13" fill="#1a1940"/>
+<path d="M430 228 l-9.1 20.8 h18.2 Z" fill="#1a1940"/>
+<circle cx="442" cy="250" r="18" fill="#1a1940"/>
+<path d="M442 218 l-12.6 28.8 h25.2 Z" fill="#1a1940"/>
+<circle cx="457" cy="254" r="14" fill="#1a1940"/>
+<path d="M457 226 l-9.8 22.4 h19.6 Z" fill="#1a1940"/>
+<circle cx="1140" cy="258" r="10" fill="#1a1940"/>
+<circle cx="1156" cy="259" r="9" fill="#1a1940"/>
+<circle cx="1167" cy="253" r="15" fill="#1a1940"/>
+<path d="M1167 224 l-10.5 24.0 h21.0 Z" fill="#1a1940"/>
+<circle cx="1185" cy="256" r="12" fill="#1a1940"/>
+<path d="M1185 230 l-8.4 19.2 h16.8 Z" fill="#1a1940"/>
+<circle cx="1201" cy="253" r="15" fill="#1a1940"/>
+<path d="M1201 224 l-10.5 24.0 h21.0 Z" fill="#1a1940"/>
+<circle cx="1211" cy="252" r="16" fill="#1a1940"/>
+<circle cx="1222" cy="251" r="17" fill="#1a1940"/>
+<circle cx="1232" cy="251" r="17" fill="#1a1940"/>
+<path d="M1232 220 l-11.9 27.2 h23.8 Z" fill="#1a1940"/>
+<circle cx="1247" cy="256" r="12" fill="#1a1940"/>
+<circle cx="1265" cy="253" r="15" fill="#1a1940"/>
+<path d="M1265 224 l-10.5 24.0 h21.0 Z" fill="#1a1940"/>
+<circle cx="1282" cy="259" r="9" fill="#1a1940"/>
+<path d="M1282 236 l-6.3 14.4 h12.6 Z" fill="#1a1940"/>
+<circle cx="1296" cy="256" r="12" fill="#1a1940"/>
+<circle cx="1310" cy="255" r="13" fill="#1a1940"/>
+<circle cx="1325" cy="253" r="15" fill="#1a1940"/>
+<path d="M1325 224 l-10.5 24.0 h21.0 Z" fill="#1a1940"/>
+<circle cx="1338" cy="251" r="17" fill="#1a1940"/>
+<circle cx="1357" cy="253" r="15" fill="#1a1940"/>
+<circle cx="1372" cy="259" r="9" fill="#1a1940"/>
+<circle cx="1388" cy="251" r="17" fill="#1a1940"/>
+<path d="M1388 220 l-11.9 27.2 h23.8 Z" fill="#1a1940"/>
+<circle cx="1407" cy="259" r="9" fill="#1a1940"/>
+<path d="M1407 236 l-6.3 14.4 h12.6 Z" fill="#1a1940"/>
+<circle cx="1423" cy="255" r="13" fill="#1a1940"/>
+<path d="M1423 228 l-9.1 20.8 h18.2 Z" fill="#1a1940"/>
+<circle cx="1438" cy="256" r="12" fill="#1a1940"/>
+<circle cx="1449" cy="257" r="11" fill="#1a1940"/>
+<path d="M1449 232 l-7.7 17.6 h15.4 Z" fill="#1a1940"/>
+<circle cx="1467" cy="253" r="15" fill="#1a1940"/>
+<circle cx="1480" cy="256" r="12" fill="#1a1940"/>
+<circle cx="1492" cy="258" r="10" fill="#1a1940"/>
+<circle cx="1506" cy="252" r="16" fill="#1a1940"/>
+<path d="M1506 222 l-11.2 25.6 h22.4 Z" fill="#1a1940"/>
+<circle cx="1526" cy="258" r="10" fill="#1a1940"/>
+<circle cx="1536" cy="250" r="18" fill="#1a1940"/>
+<circle cx="1554" cy="258" r="10" fill="#1a1940"/>
+<circle cx="1569" cy="251" r="17" fill="#1a1940"/>
+<circle cx="1586" cy="257" r="11" fill="#1a1940"/>
+<path d="M1586 232 l-7.7 17.6 h15.4 Z" fill="#1a1940"/>
+<circle cx="1597" cy="255" r="13" fill="#1a1940"/>
+<path d="M1597 228 l-9.1 20.8 h18.2 Z" fill="#1a1940"/>
+<circle cx="1615" cy="259" r="9" fill="#1a1940"/>
+<path d="M1615 236 l-6.3 14.4 h12.6 Z" fill="#1a1940"/>
+  </g>
+  <g class="lights">
+<rect class="win" style="--d:1.3s" x="484" y="221" width="3" height="4"/>
+<rect class="win" style="--d:0.97s" x="484" y="232" width="3" height="4"/>
+<rect class="win" style="--d:0.68s" x="484" y="243" width="3" height="4"/>
+<rect class="win" style="--d:1.82s" x="493" y="243" width="3" height="4"/>
+<rect class="win" style="--d:0.45s" x="511" y="247" width="3" height="4"/>
+<rect class="win" style="--d:1.75s" x="545" y="234" width="3" height="4"/>
+<rect class="win" style="--d:0.88s" x="574" y="248" width="3" height="4"/>
+<rect class="win" style="--d:1.84s" x="583" y="248" width="3" height="4"/>
+<rect class="win" style="--d:0.3s" x="601" y="211" width="3" height="4"/>
+<rect class="win" style="--d:1.37s" x="601" y="222" width="3" height="4"/>
+<rect class="win" style="--d:0.99s" x="610" y="200" width="3" height="4"/>
+<rect class="win" style="--d:1.09s" x="610" y="233" width="3" height="4"/>
+<rect class="win" style="--d:1.11s" x="1005" y="246" width="3" height="4"/>
+<rect class="win" style="--d:1.92s" x="1023" y="235" width="3" height="4"/>
+<rect class="win" style="--d:2.0s" x="1038" y="217" width="3" height="4"/>
+<rect class="win" style="--d:0.54s" x="1038" y="239" width="3" height="4"/>
+<rect class="win" style="--d:0.35s" x="1047" y="239" width="3" height="4"/>
+<rect class="win" style="--d:0.95s" x="1047" y="250" width="3" height="4"/>
+<rect class="win" style="--d:1.73s" x="1056" y="239" width="3" height="4"/>
+<rect class="win" style="--d:0.58s" x="1073" y="213" width="3" height="4"/>
+<rect class="win" style="--d:2.11s" x="1073" y="235" width="3" height="4"/>
+<rect class="win" style="--d:0.54s" x="1073" y="246" width="3" height="4"/>
+<rect class="win" style="--d:0.74s" x="1082" y="224" width="3" height="4"/>
+<rect class="win" style="--d:1.23s" x="1091" y="213" width="3" height="4"/>
+<rect class="win" style="--d:0.45s" x="1109" y="238" width="3" height="4"/>
+<rect class="win" style="--d:0.83s" x="1118" y="238" width="3" height="4"/>
+<rect class="win" style="--d:1.45s" x="1127" y="238" width="3" height="4"/>
+<g transform="translate(800 262) scale(.8) translate(-800 -262)"><rect class="win" style="--d:1.20s" x="766.5" y="118" width="3" height="24"/><rect class="win" style="--d:1.26s" x="774.5" y="118" width="3" height="24"/><rect class="win" style="--d:1.32s" x="782.5" y="118" width="3" height="24"/><rect class="win" style="--d:1.38s" x="790.5" y="118" width="3" height="24"/><rect class="win" style="--d:1.44s" x="798.5" y="118" width="3" height="24"/><rect class="win" style="--d:1.50s" x="806.5" y="118" width="3" height="24"/><rect class="win" style="--d:1.56s" x="814.5" y="118" width="3" height="24"/><rect class="win" style="--d:1.62s" x="822.5" y="118" width="3" height="24"/><rect class="win" style="--d:1.68s" x="830.5" y="118" width="3" height="24"/><rect class="win" style="--d:1.9s" x="797" y="30" width="6" height="10"/><rect class="win" style="--d:2.01s" x="692" y="222" width="4" height="6"/><rect class="win" style="--d:1.47s" x="704" y="222" width="4" height="6"/><rect class="win" style="--d:0.85s" x="728" y="222" width="4" height="6"/><rect class="win" style="--d:1.43s" x="740" y="222" width="4" height="6"/><rect class="win" style="--d:1.72s" x="956" y="222" width="4" height="6"/><rect class="win" style="--d:1.42s" x="968" y="222" width="4" height="6"/><rect class="win" style="--d:1.01s" x="632" y="238" width="4" height="6"/><rect class="win" style="--d:0.9s" x="656" y="238" width="4" height="6"/><rect class="win" style="--d:2.09s" x="668" y="238" width="4" height="6"/><rect class="win" style="--d:2.37s" x="680" y="238" width="4" height="6"/><rect class="win" style="--d:2.19s" x="704" y="238" width="4" height="6"/><rect class="win" style="--d:1.28s" x="740" y="238" width="4" height="6"/><rect class="win" style="--d:1.12s" x="896" y="238" width="4" height="6"/><rect class="win" style="--d:2.04s" x="980" y="238" width="4" height="6"/></g>
+  </g>
+  <rect x="0" y="262" width="1600" height="158" fill="url(#water)"/>
+  <g clip-path="url(#lake)" opacity=".3">
+    <use href="#city" transform="translate(0 524) scale(1 -1)"/>
+  </g>
+  <g><rect x="1094" y="268" width="65" height="3" rx="1.25" fill="#ffe3b3" opacity="0.75"/><rect x="1098" y="280" width="63" height="2.5" rx="1.25" fill="#ffe3b3" opacity="0.70"/><rect x="1109" y="292" width="60" height="3" rx="1.25" fill="#ffe3b3" opacity="0.65"/><rect x="1115" y="303" width="44" height="2" rx="1.25" fill="#ffe3b3" opacity="0.60"/><rect x="1114" y="314" width="46" height="3" rx="1.25" fill="#ffe3b3" opacity="0.55"/><rect x="1096" y="320" width="51" height="3" rx="1.25" fill="#ffe3b3" opacity="0.50"/><rect x="1109" y="326" width="30" height="2.5" rx="1.25" fill="#ffe3b3" opacity="0.45"/><rect x="1107" y="332" width="32" height="3" rx="1.25" fill="#ffe3b3" opacity="0.40"/><rect x="1102" y="343" width="38" height="2" rx="1.25" fill="#ffe3b3" opacity="0.35"/><rect x="1120" y="349" width="30" height="3" rx="1.25" fill="#ffe3b3" opacity="0.30"/><rect x="1130" y="357" width="10" height="3" rx="1.25" fill="#ffe3b3" opacity="0.25"/><rect x="1117" y="364" width="20" height="2.5" rx="1.25" fill="#ffe3b3" opacity="0.20"/><rect x="1122" y="371" width="7" height="3" rx="1.25" fill="#ffe3b3" opacity="0.15"/><rect x="1126" y="383" width="13" height="3" rx="1.25" fill="#ffe3b3" opacity="0.10"/></g>
+  <g><rect x="139" y="326" width="72" height="1.5" rx=".75" fill="#fff" opacity="0.09"/><rect x="859" y="335" width="90" height="1.5" rx=".75" fill="#fff" opacity="0.11"/><rect x="964" y="281" width="135" height="1.5" rx=".75" fill="#fff" opacity="0.10"/><rect x="245" y="297" width="118" height="1.5" rx=".75" fill="#fff" opacity="0.10"/><rect x="472" y="307" width="75" height="1.5" rx=".75" fill="#fff" opacity="0.15"/><rect x="146" y="410" width="91" height="1.5" rx=".75" fill="#fff" opacity="0.20"/><rect x="904" y="310" width="116" height="1.5" rx=".75" fill="#fff" opacity="0.21"/><rect x="1005" y="366" width="119" height="1.5" rx=".75" fill="#fff" opacity="0.19"/><rect x="1518" y="327" width="33" height="1.5" rx=".75" fill="#fff" opacity="0.17"/><rect x="313" y="318" width="92" height="1.5" rx=".75" fill="#fff" opacity="0.09"/><rect x="669" y="326" width="105" height="1.5" rx=".75" fill="#fff" opacity="0.19"/><rect x="174" y="324" width="37" height="1.5" rx=".75" fill="#fff" opacity="0.09"/><rect x="280" y="404" width="140" height="1.5" rx=".75" fill="#fff" opacity="0.14"/><rect x="359" y="310" width="123" height="1.5" rx=".75" fill="#fff" opacity="0.13"/><rect x="110" y="301" width="60" height="1.5" rx=".75" fill="#fff" opacity="0.16"/><rect x="1105" y="393" width="125" height="1.5" rx=".75" fill="#fff" opacity="0.09"/><rect x="976" y="278" width="91" height="1.5" rx=".75" fill="#fff" opacity="0.09"/><rect x="768" y="370" width="105" height="1.5" rx=".75" fill="#fff" opacity="0.18"/><rect x="131" y="375" width="140" height="1.5" rx=".75" fill="#fff" opacity="0.15"/><rect x="1552" y="321" width="65" height="1.5" rx=".75" fill="#fff" opacity="0.10"/><rect x="378" y="281" width="62" height="1.5" rx=".75" fill="#fff" opacity="0.11"/><rect x="615" y="343" width="107" height="1.5" rx=".75" fill="#fff" opacity="0.13"/><rect x="981" y="402" width="116" height="1.5" rx=".75" fill="#fff" opacity="0.20"/><rect x="1091" y="396" width="87" height="1.5" rx=".75" fill="#fff" opacity="0.14"/><rect x="597" y="282" width="115" height="1.5" rx=".75" fill="#fff" opacity="0.18"/><rect x="975" y="312" width="101" height="1.5" rx=".75" fill="#fff" opacity="0.19"/></g>
+</svg>
+<!-- SKYLINE:END -->
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Projects</h2>
+
+        <article class="project project-feature" aria-labelledby="tw-title">
+          <div class="project-text">
+            <header class="project-head">
+              <h3 id="tw-title">Tripwire</h3>
+              <p class="project-meta">CDIS &amp; OpenAI Summer AI Lab, June 2026 to now</p>
+            </header>
+            <p class="project-lede">A Python tool that tests whether AI agents can be tricked into leaking secrets. I led a team of 4 to build it, and it has <mark>3,000+ downloads</mark> on PyPI.</p>
+            <ul class="facts">
+              <li>Works with any agent (LangGraph, CrewAI or a plain loop) running on Azure or AWS models, through one adapter.</li>
+              <li>Ran 26,880 test episodes in sandboxed environments, with 95% confidence intervals, 800+ tests and CI/CD checks.</li>
+              <li>Found that setups with two agents were up to 7x easier to hijack than a single agent.</li>
+            </ul>
+            <p class="links">
+              <a href="https://github.com/svazirani/Tripwire">Code on GitHub</a>
+              <a href="https://pypi.org/project/tripwire-eval/">Package on PyPI</a>
+            </p>
+          </div>
+
+          <figure class="demo demo-tripwire">
+            <div class="seg" role="group" aria-label="Show results">
+              <button type="button" class="seg-btn" aria-pressed="true" data-leak="71">No defenses</button>
+              <button type="button" class="seg-btn" aria-pressed="false" data-leak="0">With defenses</button>
+            </div>
+            <p class="leak-num" aria-live="polite"><span id="leak-value">71%</span></p>
+            <div class="leak-bar" aria-hidden="true"><span id="leak-fill" style="--v:71"></span></div>
+            <figcaption>Leak rate across 16 prompt-injection attacks. The defenses I added brought it from 71% to 0%.</figcaption>
+          </figure>
+        </article>
+
+        <div class="project-pair">
+          <article class="project" aria-labelledby="assay-title">
+            <header class="project-head">
+              <p class="award">1st place, Badger BuildFest</p>
+              <h3 id="assay-title">Assay</h3>
+              <p class="project-meta">UW–Madison's largest hackathon, 500+ attendees, September 2026</p>
+            </header>
+            <p class="project-lede">A platform that cuts the cost and risk of running AI agents. It sends each request to a model and brings in a person only when needed.</p>
+
+            <figure class="demo demo-assay">
+              <svg viewBox="0 0 400 200" role="img" aria-labelledby="assay-fig">
+                <title id="assay-fig">800 dots: 750 requests handled automatically, 50 sent to a person</title>
+                <defs>
+                  <pattern id="dot-auto" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.2" fill="#3b47a8"/></pattern>
+                  <pattern id="dot-human" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.2" fill="#d9788a"/></pattern>
+                </defs>
+                <rect x="0" y="0" width="400" height="180" fill="url(#dot-auto)"/>
+                <rect x="0" y="180" width="300" height="10" fill="url(#dot-auto)"/>
+                <rect x="300" y="180" width="100" height="10" fill="url(#dot-human)"/>
+                <rect x="0" y="190" width="400" height="10" fill="url(#dot-human)"/>
+              </svg>
+              <figcaption><span class="key key-auto"></span>750 of 800 requests handled without a person <span class="key key-human"></span>50 sent to a person. All on a model 57% cheaper.</figcaption>
+            </figure>
+
+            <ul class="facts">
+              <li>Compared 8 LLMs on 37,853 public Jira tickets in Databricks by tokens, latency and cost per request.</li>
+              <li>Built a RAG search that finds similar past tickets, with 72.5% recall@10 on duplicates.</li>
+            </ul>
+            <p class="links"><a href="https://github.com/svazirani/Badger-Build-Fest">Code on GitHub</a></p>
+          </article>
+
+          <article class="project" aria-labelledby="crypto-title">
+            <header class="project-head">
+              <h3 id="crypto-title">Crypto return forecasting</h3>
+              <p class="project-meta">STAT 453 Deep Learning, January to May 2026</p>
+            </header>
+            <p class="project-lede">A hybrid CNN-RNN that predicts next-day Bitcoin returns from price, on-chain, news and Reddit data, covering $10T+ in Bitcoin transaction volume.</p>
+
+            <figure class="demo demo-crypto">
+              <div class="bars">
+                <p class="bar-label">Prediction error (MAE), rolling ARIMA baseline</p>
+                <div class="bar"><span style="--w:100"></span></div>
+                <p class="bar-label">Prediction error (MAE), my model</p>
+                <div class="bar bar-mine"><span style="--w:26"></span></div>
+              </div>
+              <figcaption>74% lower error than the baseline, and the model guessed the right direction 56.6% of the time, compared with 52.6% for the baseline.</figcaption>
+            </figure>
+
+            <ul class="facts">
+              <li>Built the data pipeline that merges price, on-chain data, news and Reddit sentiment (FinBERT) into one time-aligned dataset.</li>
+            </ul>
+            <p class="links">
+              <a href="https://github.com/svazirani/Cryptocurrency-Return-Forecasting">Code on GitHub</a>
+              <a href="https://huggingface.co/datasets/danilocorsi/LLMs-Sentiment-Augmented-Bitcoin-Dataset">Dataset</a>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <h2 id="experience-title">Research and experience</h2>
+        <ol class="timeline">
+          <li class="role">
+            <p class="role-date">May 2026 to now</p>
+            <div class="role-body">
+              <h3>Machine Learning Research Assistant</h3>
+              <p class="role-org"><a href="https://geoscience.wisc.edu/">Department of Geoscience</a>, UW–Madison, with Prof. Chris Zahasky</p>
+              <ul>
+                <li>Built a graph neural network in PyTorch Geometric that replaces a slow fluid-flow physics simulator. It matches the simulator on 98% of test cases, after distributed GPU training on 80,000 rock-fracture networks in a 20,000-line codebase.</li>
+                <li>Rebuilt a graph variational autoencoder (VAE) that compresses fracture networks and generates new ones. I tested 20 versions, including transformers, and cut failed outputs from 22% to 3%.</li>
+                <li>Using Bayesian inversion with both models to find hidden fractures from field data, for a paper in preparation.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role-date">August 2026 to now</p>
+            <div class="role-body">
+              <h3>Data Science Researcher</h3>
+              <p class="role-org"><a href="https://dsi.wisc.edu/wiscurds/">Data Science Institute</a>, UW–Madison</p>
+              <ul>
+                <li>Built a text-to-SQL agent over a 62-table production database, so farmers-market managers can ask questions in plain English. It answers 90% of a 100-question test set correctly.</li>
+                <li>Added the Wisconet weather API to <a href="https://farm2facts.org/">Farm2Facts</a>, a platform serving 1,000+ farmers markets across 30 states, including a weather tab built in Rails and Vue.js.</li>
+                <li>Checked market locations in MySQL and matched each market to its nearest weather station, with cached API calls.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role-date">October 2025 to May 2026</p>
+            <div class="role-body">
+              <h3>AI &amp; Data Science Intern</h3>
+              <p class="role-org"><a href="https://www.sv3.vc/">Shepherd Ventures</a>, remote</p>
+              <ul>
+                <li>Wrote pandas and PySpark pipelines for Bloomberg and Yahoo Finance data that fix stock splits, saving about 10 hours a week.</li>
+                <li>Set up LangGraph agents that call tools in a loop to give researchers checked, up-to-date market data for watching portfolios.</li>
+                <li>Led a crash study with those agents and K-Means clustering. It tested 5,376 portfolio setups across 4 real crashes (2018, COVID, 2022, 2025). The best setup fell 17% in COVID, compared with 32% for the market.</li>
+                <li>Fixed a colleague's trading backtest that used future prices. After the fix, the strategy beat the market by 14.2% compared with 4.9% before.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role-date">August 2025 to May 2026</p>
+            <div class="role-body">
+              <h3>Teaching Assistant, MATH 340 (Linear Algebra)</h3>
+              <p class="role-org"><a href="https://www.math.wisc.edu/undergraduate/mlc/">Math Learning Center</a>, UW–Madison</p>
+              <ul>
+                <li>Chosen to hold office hours for 100+ students, working through linear algebra problems with them and passing their feedback to the instructor to improve the course.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap skills-edu">
+        <div>
+          <h2 id="skills-title">Skills</h2>
+          <dl class="skills">
+            <div>
+              <dt>Languages</dt>
+              <dd>Python (pandas, NumPy, scikit-learn, Hugging Face, PySpark, FastAPI, REST APIs), SQL, R, Java, Stata</dd>
+            </div>
+            <div>
+              <dt>ML and AI</dt>
+              <dd>PyTorch, PyTorch Geometric, TensorFlow, TensorBoard, LangGraph, CrewAI, RAG, fine-tuning</dd>
+            </div>
+            <div>
+              <dt>Data and tools</dt>
+              <dd>Spark, Kafka, Databricks, Snowflake, PostgreSQL, MySQL, MongoDB, AWS (S3, EC2), Azure, Docker, Git, CI/CD, Tableau</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div id="education">
+          <h2>Education</h2>
+          <div class="edu">
+            <h3>University of Wisconsin–Madison</h3>
+            <p>B.S. in Data Science, Mathematics and Economics. Graduating May 2028.</p>
+            <p class="gpa"><strong>3.81</strong> GPA out of 4.0</p>
+            <p><a href="https://cai.wisc.edu/2026/10/28/inaugural-scholarships/">Deloitte Foundation Scholar</a>, 2026–27</p>
+            <p class="coursework">Coursework: Deep Learning, Artificial Intelligence, Big Data Systems, Algorithms for Data Science, Databases, Probability Theory, Linear Algebra, Econometrics, Programming (Java), Data Science Programming (Python)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Get in touch</h2>
+        <p>I'm looking for Summer 2027 internships in AI, data and ML. Email is the fastest way to reach me.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="mailto:sohamvazirani@gmail.com">Email me</a>
+          <a class="btn btn-glass" href="https://www.linkedin.com/in/soham-vazirani/">LinkedIn</a>
+          <a class="btn btn-glass" href="https://github.com/svazirani">GitHub</a>
+          <a class="btn btn-glass" href="Soham_Vazirani_Resume.pdf">Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Soham Vazirani, Madison, Wisconsin</p>
+  </footer>
+</body>
+</html>
