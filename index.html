@@ -23,8 +23,8 @@
     <a class="nav-name" href="#top">Soham Vazirani</a>
     <nav aria-label="Main">
       <ul>
-        <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -263,6 +263,50 @@
 <!-- SKYLINE:END -->
     </section>
 
+    <section class="section section-alt section-tight" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <h2 id="experience-title">Research and experience</h2>
+        <ol class="roles">
+          <li class="role">
+            <p class="role-date">September 2026 to now</p>
+            <div class="role-body">
+              <h3>Data Analyst Research Intern</h3>
+              <p class="role-org">Education finance research with <a href="https://elpa.education.wisc.edu/fac-staff/saldana-christopher/">Prof. Christopher Saldaña</a>, <a href="https://call-ecl.wcer.wisc.edu/call-mei/" class="nowrap">CALL-MEI</a>, UW–Madison</p>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role-date">August 2026 to now</p>
+            <div class="role-body">
+              <h3>Data Science Researcher</h3>
+              <p class="role-org"><a href="https://dsi.wisc.edu/wiscurds/">Data Science Institute</a>, UW–Madison, on <a href="https://farm2facts.org/">Farm2Facts</a></p>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role-date">May 2026 to now</p>
+            <div class="role-body">
+              <h3>Machine Learning Research Assistant</h3>
+              <p class="role-org"><a href="https://geoscience.wisc.edu/">Department of Geoscience</a>, UW–Madison, with Prof. Chris Zahasky</p>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role-date">October 2025 to May 2026</p>
+            <div class="role-body">
+              <h3>AI &amp; Data Science Intern</h3>
+              <p class="role-org"><a href="https://www.sv3.vc/">Shepherd Ventures</a>, remote</p>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role-date">August 2025 to May 2026</p>
+            <div class="role-body">
+              <h3>Teaching Assistant, MATH 340 (Linear Algebra)</h3>
+              <p class="role-org"><a href="https://www.math.wisc.edu/undergraduate/mlc/">Math Learning Center</a>, UW–Madison</p>
+            </div>
+          </li>
+        </ol>
+        <p class="roles-note">What I did in each role is on my <a href="Soham_Vazirani_Resume.pdf">resume</a>.</p>
+      </div>
+    </section>
+
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="wrap">
         <h2 id="projects-title">Projects</h2>
@@ -359,122 +403,157 @@
           </p>
         </article>
 
-        <div class="project-pair">
-          <article class="project" aria-labelledby="assay-title">
-            <header class="project-head">
-              <p class="award">1st place, Badger BuildFest</p>
-              <h3 id="assay-title">Assay</h3>
-              <p class="project-meta">UW–Madison's largest hackathon, 500+ attendees, September 2026</p>
-            </header>
-            <p class="project-lede">A platform that cuts the cost and risk of running AI agents. It sends each request to a model and brings in a person only when needed.</p>
+        <article class="project project-wide" aria-labelledby="assay-title">
+          <header class="project-head">
+            <p class="award">1st place, Badger BuildFest</p>
+            <h3 id="assay-title">Assay</h3>
+            <p class="project-meta">UW–Madison's largest hackathon, 500+ attendees, September 2026</p>
+          </header>
+          <p class="project-lede">A platform that cuts the cost and risk of running AI agents. It tests which model to trust for a job, sends each request to that model, and brings in a person only when needed.</p>
 
-            <figure class="demo demo-assay">
-              <svg viewBox="0 0 400 200" role="img" aria-labelledby="assay-fig">
-                <title id="assay-fig">800 dots: 750 requests handled automatically, 50 sent to a person</title>
-                <defs>
-                  <pattern id="dot-auto" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.2" fill="#3b47a8"/></pattern>
-                  <pattern id="dot-human" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.2" fill="#d9788a"/></pattern>
-                </defs>
-                <rect x="0" y="0" width="400" height="180" fill="url(#dot-auto)"/>
-                <rect x="0" y="180" width="300" height="10" fill="url(#dot-auto)"/>
-                <rect x="300" y="180" width="100" height="10" fill="url(#dot-human)"/>
-                <rect x="0" y="190" width="400" height="10" fill="url(#dot-human)"/>
-              </svg>
-              <figcaption><span class="key key-auto"></span>750 of 800 requests handled without a person <span class="key key-human"></span>50 sent to a person. All on a model 57% cheaper.</figcaption>
-            </figure>
-
-            <ul class="facts">
-              <li>Compared 8 LLMs on 37,853 public Jira tickets in Databricks by tokens, latency and cost per request.</li>
-              <li>Built a RAG search that finds similar past tickets, with 72.5% recall@10 on duplicates.</li>
-            </ul>
-            <p class="links"><a href="https://github.com/svazirani/Badger-Build-Fest">Code on GitHub</a></p>
-          </article>
-
-          <article class="project" aria-labelledby="crypto-title">
-            <header class="project-head">
-              <h3 id="crypto-title">Crypto return forecasting</h3>
-              <p class="project-meta">STAT 453 Deep Learning, January to May 2026</p>
-            </header>
-            <p class="project-lede">A hybrid CNN-RNN that predicts next-day Bitcoin returns from price, on-chain, news and Reddit data, covering $10T+ in Bitcoin transaction volume.</p>
-
-            <figure class="demo demo-crypto">
-              <div class="bars">
-                <p class="bar-label">Prediction error (MAE), rolling ARIMA baseline</p>
-                <div class="bar"><span style="--w:100"></span></div>
-                <p class="bar-label">Prediction error (MAE), my model</p>
-                <div class="bar bar-mine"><span style="--w:26"></span></div>
+          <figure class="demo shots" aria-labelledby="shots-title">
+            <div class="shots-head">
+              <p class="shots-title" id="shots-title">Screens from the working app</p>
+              <div class="seg seg-light" role="tablist" aria-label="Assay screens">
+                <button type="button" class="seg-btn" role="tab" id="shot-tab-1" aria-controls="shot-1" aria-selected="true">Dashboard</button>
+                <button type="button" class="seg-btn" role="tab" id="shot-tab-2" aria-controls="shot-2" aria-selected="false" tabindex="-1">Picking a model</button>
+                <button type="button" class="seg-btn" role="tab" id="shot-tab-3" aria-controls="shot-3" aria-selected="false" tabindex="-1">Routing</button>
+                <button type="button" class="seg-btn" role="tab" id="shot-tab-4" aria-controls="shot-4" aria-selected="false" tabindex="-1">Where models fail</button>
               </div>
-              <figcaption>74% lower error than the baseline, and the model guessed the right direction 56.6% of the time, compared with 52.6% for the baseline.</figcaption>
+            </div>
+            <div class="shot" role="tabpanel" id="shot-1" aria-labelledby="shot-tab-1">
+              <a class="shot-link" href="img/assay-dashboard.webp"><img src="img/assay-dashboard.webp" width="1600" height="498" alt="Assay dashboard showing 1,362 tickets evaluated, 5,125 answers verified, and 1,793 of 2,321 high-confidence answers that were wrong."></a>
+              <p class="shot-cap">After replaying 1,362 real tickets through 8 models. The red number is the reason Assay exists: of 2,321 answers the models called at least 95% certain, 1,793 were wrong.</p>
+            </div>
+            <div class="shot" role="tabpanel" id="shot-2" aria-labelledby="shot-tab-2" hidden>
+              <a class="shot-link" href="img/assay-model-choice.webp"><img src="img/assay-model-choice.webp" width="1600" height="788" alt="Chart of each model's precision against its cost per 1,000 tickets, with gpt-oss 20B chosen as the main model." loading="lazy"></a>
+              <p class="shot-cap">Each model's accuracy against its cost. Assay picked the cheap gpt-oss 20B as the main model, kept two backups, and dropped five. No model reached the 90% bar, so none may act without a person checking.</p>
+            </div>
+            <div class="shot" role="tabpanel" id="shot-3" aria-labelledby="shot-tab-3" hidden>
+              <a class="shot-link" href="img/assay-routing.webp"><img src="img/assay-routing.webp" width="1600" height="537" alt="Bar showing where 800 requests went: 182 to the main model, 234 and 334 to two backups, and 50 to a person." loading="lazy"></a>
+              <p class="shot-cap">A load test of 800 requests. When the main model hit rate limits, backups took over, and 750 requests were answered without a person. The other 50 went to a person.</p>
+            </div>
+            <div class="shot" role="tabpanel" id="shot-4" aria-labelledby="shot-tab-4" hidden>
+              <a class="shot-link" href="img/assay-confident.webp"><img src="img/assay-confident.webp" width="1600" height="602" alt="List of the 1,793 confident mistakes grouped by type, led by wrong parent project at 45% and not actually a duplicate at 39%." loading="lazy"></a>
+              <p class="shot-cap">The 1,793 confident mistakes, grouped by what went wrong. Most were tickets filed under the wrong parent project, or called duplicates when they were not.</p>
+            </div>
+          </figure>
+
+          <ul class="facts">
+            <li>Compared 8 LLMs on 37,853 public Jira tickets in Databricks by tokens, latency and cost per request.</li>
+            <li>Built a RAG search that finds similar past tickets, with 72.5% recall@10 on duplicates.</li>
+            <li>Built human-in-the-loop routing that handled 750 of 800 requests without a person, on a model 57% cheaper.</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/svazirani/Badger-Build-Fest">Code on GitHub</a>
+            <a href="https://www.youtube.com/watch?v=Xhl1AXFDvE8">Demo video</a>
+            <a href="https://github.com/svazirani/Badger-Build-Fest/blob/main/docs/ASSAY_REPORT.pdf">Full report (PDF)</a>
+          </p>
+        </article>
+
+        <article class="project project-wide" aria-labelledby="crypto-title">
+          <header class="project-head">
+            <h3 id="crypto-title">Crypto return forecasting</h3>
+            <p class="project-meta">STAT 453 Deep Learning, team of 4, January to May 2026</p>
+          </header>
+          <p class="project-lede">A hybrid CNN-RNN that predicts next-day Bitcoin returns from price, on-chain, news and Reddit data, covering $10T+ in Bitcoin transaction volume.</p>
+
+          <div class="crypto-grid">
+            <figure class="demo demo-panel" aria-labelledby="arch-title">
+              <p class="panel-title" id="arch-title">How the model reads the data</p>
+              <div class="arch">
+                <div class="arch-streams">
+                  <div class="arch-row"><p class="arch-in"><strong>Price and technicals</strong>14 features, like RSI and moving averages</p><p class="arch-enc">CNN, GRU, attention</p></div>
+                  <div class="arch-row"><p class="arch-in"><strong>On-chain activity</strong>13 features, like hash rate and transaction volume</p><p class="arch-enc">CNN, GRU, attention</p></div>
+                  <div class="arch-row"><p class="arch-in"><strong>News and Reddit mood</strong>5 sources, scored with FinBERT</p><p class="arch-enc">CNN, GRU, attention</p></div>
+                </div>
+                <p class="arch-out"><strong>Next-day return</strong>the three streams are merged into one forecast</p>
+              </div>
+              <figcaption>Each data source gets its own branch, so the model learns patterns in each before combining them. 2,321 days of data, February 2018 to June 2024, split by date so the test set is always in the future.</figcaption>
             </figure>
 
-            <ul class="facts">
-              <li>Built the data pipeline that merges price, on-chain data, news and Reddit sentiment (FinBERT) into one time-aligned dataset.</li>
-            </ul>
-            <p class="links">
-              <a href="https://github.com/svazirani/Cryptocurrency-Return-Forecasting">Code on GitHub</a>
-              <a href="https://huggingface.co/datasets/danilocorsi/LLMs-Sentiment-Augmented-Bitcoin-Dataset">Dataset</a>
-            </p>
-          </article>
+            <div class="crypto-side">
+              <figure class="demo demo-panel">
+                <p class="panel-title">Against a standard baseline</p>
+                <div class="bars">
+                  <p class="bar-label">Prediction error (MAE), rolling ARIMA</p>
+                  <div class="bar"><span style="--w:100"></span></div>
+                  <p class="bar-label">Prediction error (MAE), our model</p>
+                  <div class="bar bar-mine"><span style="--w:26"></span></div>
+                </div>
+                <figcaption>74% lower error. It guessed the right direction 56.6% of the time, compared with 52.6% for the baseline.</figcaption>
+              </figure>
+
+              <figure class="demo demo-panel">
+                <p class="panel-title">What each data source adds</p>
+                <ul class="ablation">
+                  <li><span>Without on-chain data</span><span class="abl-track"><span class="abl-bar abl-neg" style="--w:7.89"></span></span><span class="abl-val">−7.9</span></li>
+                  <li><span>Without price data</span><span class="abl-track"><span class="abl-bar abl-neg" style="--w:1.32"></span></span><span class="abl-val">−1.3</span></li>
+                  <li><span>Without news and Reddit</span><span class="abl-track"><span class="abl-bar abl-pos" style="--w:1.32"></span></span><span class="abl-val">+1.3</span></li>
+                </ul>
+                <figcaption>Change in direction accuracy, in percentage points, when one source is taken out. On-chain data mattered most.</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <ul class="facts">
+            <li>My part: the data pipeline. I collected and cleaned the data, merged price, on-chain, news and Reddit sentiment (FinBERT) into one time-aligned dataset, and wrote the sliding-window loader and date-based split.</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/svazirani/Cryptocurrency-Return-Forecasting">Code on GitHub</a>
+            <a href="https://drive.google.com/file/d/1SVyG3_8tQ-LwQcWhPSUhS_IBawwc-BAI/view?usp=sharing">Working paper</a>
+            <a href="https://huggingface.co/datasets/danilocorsi/LLMs-Sentiment-Augmented-Bitcoin-Dataset">Dataset</a>
+          </p>
+        </article>
+
+        <div class="more">
+          <button type="button" class="more-btn" id="more-btn" aria-expanded="false" aria-controls="more-projects">View all projects</button>
+          <div class="more-grid" id="more-projects" hidden>
+            <article class="project mini" aria-labelledby="ss-title">
+              <div class="mini-head">
+                <img class="mini-logo" src="img/stylesnap-logo.webp" width="64" height="64" alt="" loading="lazy">
+                <header>
+                  <h3 id="ss-title">StyleSnap</h3>
+                  <p class="project-meta">MadHacks, November 2024</p>
+                </header>
+              </div>
+              <p>A phone app that plans outfits from the clothes you already own, so you are not stuck guessing what to wear to an interview or a game day.</p>
+              <ol class="flow" aria-label="How StyleSnap works">
+                <li>Snap a photo of a clothing item</li>
+                <li>A classifier sorts it by type and season</li>
+                <li>It joins your virtual wardrobe</li>
+                <li>Pick an occasion and GPT suggests an outfit</li>
+              </ol>
+              <p class="mini-stack">Flask, MongoDB, React Native, OpenAI API</p>
+              <p class="links"><a href="https://github.com/svazirani/fashionistAI">Code on GitHub</a></p>
+            </article>
+
+            <article class="project mini" aria-labelledby="us-title">
+              <div class="mini-head">
+                <header>
+                  <h3 id="us-title">UrbanSafe</h3>
+                  <p class="project-meta">MadData hackathon, team of 5, February 2025</p>
+                </header>
+              </div>
+              <p>An interactive web app for exploring a year of Chicago crime reports, with a map, a heatmap, and filters by crime type, police district and month.</p>
+              <figure class="us-fig">
+                <img class="us-map" src="img/urbansafe-map.svg" width="330" height="414" alt="Dot map of Chicago built from 140,225 crime reports, brighter where there were more." loading="lazy">
+                <div class="us-side">
+                  <div class="hours" role="img" aria-label="Reports by hour of day, lowest at 5 am and highest at 3 pm"><span style="--h:50"></span><span style="--h:53"></span><span style="--h:48"></span><span style="--h:39"></span><span style="--h:31"></span><span style="--h:28"></span><span style="--h:30"></span><span style="--h:42"></span><span style="--h:58"></span><span style="--h:65"></span><span style="--h:72"></span><span style="--h:78"></span><span style="--h:94"></span><span style="--h:81"></span><span style="--h:87"></span><span style="--h:100"></span><span style="--h:95"></span><span style="--h:96"></span><span style="--h:93"></span><span style="--h:87"></span><span style="--h:81"></span><span style="--h:73"></span><span style="--h:68"></span><span style="--h:64"></span></div>
+                  <p class="hours-axis"><span>12 am</span><span>12 pm</span><span>11 pm</span></p>
+                  <figcaption>The map plots all 140,225 reports in the app's data, February 2024 to February 2025, from their coordinates. The bars count reports by hour: fewest at 5 am, most at 3 pm.</figcaption>
+                </div>
+              </figure>
+              <p class="mini-stack">R, Shiny, Leaflet, ggplot2, dplyr</p>
+              <p class="links"><a href="https://github.com/svazirani/MadData-25-Urban-Safe-">Code on GitHub</a></p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
-      <div class="wrap">
-        <h2 id="experience-title">Research and experience</h2>
-        <ol class="timeline">
-          <li class="role">
-            <p class="role-date">May 2026 to now</p>
-            <div class="role-body">
-              <h3>Machine Learning Research Assistant</h3>
-              <p class="role-org"><a href="https://geoscience.wisc.edu/">Department of Geoscience</a>, UW–Madison, with Prof. Chris Zahasky</p>
-              <ul>
-                <li>Built a graph neural network in PyTorch Geometric that replaces a slow fluid-flow physics simulator. It matches the simulator on 98% of test cases, after distributed GPU training on 80,000 rock-fracture networks in a 20,000-line codebase.</li>
-                <li>Rebuilt a graph variational autoencoder (VAE) that compresses fracture networks and generates new ones. I tested 20 versions, including transformers, and cut failed outputs from 22% to 3%.</li>
-                <li>Using Bayesian inversion with both models to find hidden fractures from field data, for a paper in preparation.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="role">
-            <p class="role-date">August 2026 to now</p>
-            <div class="role-body">
-              <h3>Data Science Researcher</h3>
-              <p class="role-org"><a href="https://dsi.wisc.edu/wiscurds/">Data Science Institute</a>, UW–Madison</p>
-              <ul>
-                <li>Built a text-to-SQL agent over a 62-table production database, so farmers-market managers can ask questions in plain English. It answers 90% of a 100-question test set correctly.</li>
-                <li>Added the Wisconet weather API to <a href="https://farm2facts.org/">Farm2Facts</a>, a platform serving 1,000+ farmers markets across 30 states, including a weather tab built in Rails and Vue.js.</li>
-                <li>Checked market locations in MySQL and matched each market to its nearest weather station, with cached API calls.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="role">
-            <p class="role-date">October 2025 to May 2026</p>
-            <div class="role-body">
-              <h3>AI &amp; Data Science Intern</h3>
-              <p class="role-org"><a href="https://www.sv3.vc/">Shepherd Ventures</a>, remote</p>
-              <ul>
-                <li>Wrote pandas and PySpark pipelines for Bloomberg and Yahoo Finance data that fix stock splits, saving about 10 hours a week.</li>
-                <li>Set up LangGraph agents that call tools in a loop to give researchers checked, up-to-date market data for watching portfolios.</li>
-                <li>Led a crash study with those agents and K-Means clustering. It tested 5,376 portfolio setups across 4 real crashes (2018, COVID, 2022, 2025). The best setup fell 17% in COVID, compared with 32% for the market.</li>
-                <li>Fixed a colleague's trading backtest that used future prices. After the fix, the strategy beat the market by 14.2% compared with 4.9% before.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="role">
-            <p class="role-date">August 2025 to May 2026</p>
-            <div class="role-body">
-              <h3>Teaching Assistant, MATH 340 (Linear Algebra)</h3>
-              <p class="role-org"><a href="https://www.math.wisc.edu/undergraduate/mlc/">Math Learning Center</a>, UW–Madison</p>
-              <ul>
-                <li>Chosen to hold office hours for 100+ students, working through linear algebra problems with them and passing their feedback to the instructor to improve the course.</li>
-              </ul>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
 
-    <section class="section" id="skills" aria-labelledby="skills-title">
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
       <div class="wrap skills-edu">
         <div>
           <h2 id="skills-title">Skills</h2>
