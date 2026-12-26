@@ -22,14 +22,23 @@ const sectionObserver = new IntersectionObserver(
 );
 [hero, ...sections].forEach((s) => s && sectionObserver.observe(s));
 
-// Tripwire demo: switch between results without and with defenses.
-const value = document.getElementById("leak-value");
-const fill = document.getElementById("leak-fill");
-document.querySelectorAll(".seg-btn").forEach((btn) => {
+// Tripwire chart: switch between the two models tested.
+// Each row stores "rate,low,high" (95% interval) per model in data attributes.
+const rows = document.querySelectorAll(".lad-row");
+function showModel(model) {
+  rows.forEach((row) => {
+    const [v, lo, hi] = row.dataset[model].split(",").map(Number);
+    row.style.setProperty("--v", v);
+    row.style.setProperty("--lo", lo);
+    row.style.setProperty("--hi", hi);
+    row.classList.toggle("is-zero", v === 0);
+    row.querySelector(".lad-val").textContent = v + "%";
+  });
+}
+document.querySelectorAll(".seg-btn[data-model]").forEach((btn) => {
   btn.addEventListener("click", () => {
-    document.querySelectorAll(".seg-btn").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-    const v = btn.dataset.leak;
-    value.textContent = v + "%";
-    fill.style.setProperty("--v", v);
+    document.querySelectorAll(".seg-btn[data-model]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+    showModel(btn.dataset.model);
   });
 });
+showModel("ds");

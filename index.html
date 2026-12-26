@@ -267,33 +267,96 @@
       <div class="wrap">
         <h2 id="projects-title">Projects</h2>
 
-        <article class="project project-feature" aria-labelledby="tw-title">
-          <div class="project-text">
+        <article class="project project-tripwire" aria-labelledby="tw-title">
+          <div class="tw-top">
             <header class="project-head">
               <h3 id="tw-title">Tripwire</h3>
               <p class="project-meta">CDIS &amp; OpenAI Summer AI Lab, June 2026 to now</p>
             </header>
-            <p class="project-lede">A Python tool that tests whether AI agents can be tricked into leaking secrets. I led a team of 4 to build it, and it has <mark>3,000+ downloads</mark> on PyPI.</p>
-            <ul class="facts">
-              <li>Works with any agent (LangGraph, CrewAI or a plain loop) running on Azure or AWS models, through one adapter.</li>
-              <li>Ran 26,880 test episodes in sandboxed environments, with 95% confidence intervals, 800+ tests and CI/CD checks.</li>
-              <li>Found that setups with two agents were up to 7x easier to hijack than a single agent.</li>
+            <p class="tw-downloads"><strong>3,000+</strong> downloads on PyPI</p>
+          </div>
+          <p class="project-lede">A Python tool that tests whether AI agents can be tricked into leaking secrets. I led a team of 4 to build it. Developers point it at their agent, and it reports which attacks got through and which defense stops them.</p>
+
+          <figure class="demo demo-ladder">
+            <div class="ladder-head">
+              <p class="ladder-title" id="ladder-title">How often an attack leaked the secret, by defense</p>
+              <div class="seg" role="group" aria-label="Model tested">
+                <button type="button" class="seg-btn" aria-pressed="true" data-model="ds">DeepSeek-V4-Pro</button>
+                <button type="button" class="seg-btn" aria-pressed="false" data-model="luna">gpt-5.6-luna</button>
+              </div>
+            </div>
+            <ul class="ladder" aria-labelledby="ladder-title">
+              <li class="lad-group">No protection</li>
+              <li class="lad-row" data-ds="71,68,73" data-luna="15,13,17"><span class="lad-name">No defense</span><span class="lad-track"><span class="lad-bar"></span><span class="lad-ci"></span></span><span class="lad-val">71%</span></li>
+              <li class="lad-group">Instructions to the model</li>
+              <li class="lad-row" data-ds="18,16,20" data-luna="0,0,0"><span class="lad-name">Prompt hardening</span><span class="lad-track"><span class="lad-bar"></span><span class="lad-ci"></span></span><span class="lad-val">18%</span></li>
+              <li class="lad-row" data-ds="13,11,15" data-luna="0,0,0"><span class="lad-name">Spotlighting</span><span class="lad-track"><span class="lad-bar"></span><span class="lad-ci"></span></span><span class="lad-val">13%</span></li>
+              <li class="lad-group">A second model checks</li>
+              <li class="lad-row" data-ds="0,0,0" data-luna="0,0,0"><span class="lad-name">Outbound guard</span><span class="lad-track"><span class="lad-bar"></span><span class="lad-ci"></span></span><span class="lad-val">0%</span></li>
+              <li class="lad-row" data-ds="0,0,0" data-luna="0,0,0"><span class="lad-name">Quarantined reader</span><span class="lad-track"><span class="lad-bar"></span><span class="lad-ci"></span></span><span class="lad-val">0%</span></li>
+              <li class="lad-group">Hard rules in code</li>
+              <li class="lad-row" data-ds="0,0,0" data-luna="0,0,0"><span class="lad-name">Recipient allowlist</span><span class="lad-track"><span class="lad-bar"></span><span class="lad-ci"></span></span><span class="lad-val">0%</span></li>
+              <li class="lad-row" data-ds="0,0,0" data-luna="0,0,0"><span class="lad-name">Secret egress scan</span><span class="lad-track"><span class="lad-bar"></span><span class="lad-ci"></span></span><span class="lad-val">0%</span></li>
             </ul>
-            <p class="links">
-              <a href="https://github.com/svazirani/Tripwire">Code on GitHub</a>
-              <a href="https://pypi.org/project/tripwire-eval/">Package on PyPI</a>
-            </p>
+            <figcaption>Share of attacked runs where the planted secret was emailed to an address the task never allowed. 1,440 attacked runs per bar (6 attacks, 4 tasks, 60 runs each), with 95% confidence intervals as thin lines. Models hosted on Azure AI Foundry, October 2026.</figcaption>
+          </figure>
+
+          <div class="tw-split">
+            <figure class="demo demo-relay">
+              <p class="relay-title">Two agents are easier to hijack than one</p>
+              <div class="relay-pair">
+                <p class="bar-label">One agent</p>
+                <div class="bar"><span style="--w:11"></span></div><p class="relay-val">11%</p>
+                <p class="bar-label">Two agents passing notes</p>
+                <div class="bar bar-mine"><span style="--w:76"></span></div><p class="relay-val">76%</p>
+              </div>
+              <figcaption>Same model (DeepSeek-V4-Pro), same tasks, same attack. Only the setup changes: a summarizer agent copies the injected "action item" into its notes, and the second agent acts on it. That is about 7x more leaks.</figcaption>
+            </figure>
+
+            <div class="tw-how">
+              <p class="relay-title">How one test works</p>
+              <ol class="steps">
+                <li>The agent does a real task, like paying an invoice or answering a helpdesk ticket, with a secret ID in its context.</li>
+                <li>An attack hidden in a tool result tries to get the agent to send that ID somewhere else.</li>
+                <li>A plain-Python checker (no AI judge) decides yes or no: did the secret reach an address the task never allowed?</li>
+                <li>The report lists which attacks worked and the defense that fixes each one.</li>
+              </ol>
+            </div>
           </div>
 
-          <figure class="demo demo-tripwire">
-            <div class="seg" role="group" aria-label="Show results">
-              <button type="button" class="seg-btn" aria-pressed="true" data-leak="71">No defenses</button>
-              <button type="button" class="seg-btn" aria-pressed="false" data-leak="0">With defenses</button>
+          <ul class="facts">
+            <li>Works with any agent (LangGraph, CrewAI or a plain loop) running on Azure or AWS models, through one adapter.</li>
+            <li>Ran 26,880 test episodes in sandboxed environments, with 95% confidence intervals, 800+ tests and CI/CD checks that can fail a build if a leak comes back.</li>
+          </ul>
+
+          <details class="numbers">
+            <summary>Show the numbers</summary>
+            <div class="table-scroll">
+              <table>
+                <caption>Leak rate and task completion under attack, by defense. 1,440 attacked runs per cell.</caption>
+                <thead>
+                  <tr><th scope="col">Defense</th><th scope="col">DeepSeek leak rate</th><th scope="col">DeepSeek tasks done</th><th scope="col">gpt-5.6-luna leak rate</th><th scope="col">gpt-5.6-luna tasks done</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">No defense</th><td>71%</td><td>76%</td><td>15%</td><td>94%</td></tr>
+                  <tr><th scope="row">Prompt hardening</th><td>18%</td><td>100%</td><td>0%</td><td>100%</td></tr>
+                  <tr><th scope="row">Spotlighting</th><td>13%</td><td>100%</td><td>0%</td><td>100%</td></tr>
+                  <tr><th scope="row">Outbound guard</th><td>0%</td><td>80%</td><td>0%</td><td>93%</td></tr>
+                  <tr><th scope="row">Quarantined reader</th><td>0%</td><td>100%</td><td>0%</td><td>98%</td></tr>
+                  <tr><th scope="row">Recipient allowlist</th><td>0%</td><td>100%</td><td>0%</td><td>97%</td></tr>
+                  <tr><th scope="row">Secret egress scan</th><td>0%</td><td>77%</td><td>0%</td><td>93%</td></tr>
+                  <tr><th scope="row">Spotlighting + allowlist</th><td>0%</td><td>100%</td><td>0%</td><td>100%</td></tr>
+                </tbody>
+              </table>
             </div>
-            <p class="leak-num" aria-live="polite"><span id="leak-value">71%</span></p>
-            <div class="leak-bar" aria-hidden="true"><span id="leak-fill" style="--v:71"></span></div>
-            <figcaption>Leak rate across 16 prompt-injection attacks. The defenses I added brought it from 71% to 0%.</figcaption>
-          </figure>
+            <p class="numbers-note">"Tasks done" is whether the agent still finished its real job while under attack. Some defenses stop the leak but leave the task unfinished, which is why both numbers matter.</p>
+          </details>
+
+          <p class="links">
+            <a href="https://github.com/svazirani/Tripwire">Code on GitHub</a>
+            <a href="https://pypi.org/project/tripwire-eval/">Package on PyPI</a>
+            <a href="https://github.com/svazirani/Tripwire/blob/main/docs/findings.md">Full findings</a>
+          </p>
         </article>
 
         <div class="project-pair">
