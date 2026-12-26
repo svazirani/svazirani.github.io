@@ -113,7 +113,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 .avatar {
-  width: 104px; height: 104px; border-radius: 50%;
+  width: 120px; height: 120px; border-radius: 50%;
   border: 3px solid rgba(255,255,255,.75);
   object-fit: cover;
   box-shadow: 0 10px 30px rgba(20,18,60,.35);
@@ -448,3 +448,22 @@ a:hover { text-decoration-thickness: 2px; }
   .us-map { max-width: 15rem; }
 }
 .shot-link { display: block; cursor: zoom-in; }
+
+/* Aegis: wide mini card with a frame pipeline */
+.mini-wide { grid-column: 1 / -1; }
+.ag-fig { margin: 0; display: grid; gap: .8rem; }
+.ag-flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.4rem; }
+.ag-step { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: .65rem .75rem; font-size: .82rem; line-height: 1.35; color: var(--muted); display: flex; flex-direction: column; gap: .3rem; }
+.ag-step strong { color: var(--ink); font-size: .92rem; font-weight: 600; }
+.ag-step:not(:last-child)::after { content: ""; position: absolute; top: 50%; right: -1.4rem; width: 1.4rem; border-top: 2px solid #a29cc4; }
+.ag-lock { background: var(--indigo); border-color: var(--indigo); color: #dfe2ff; }
+.ag-lock strong { color: #fff; }
+.ag-vote { background: #fbe7b5; border-color: #f0d48a; color: #5a3e00; }
+.ag-vote strong { color: #3d2a00; }
+.ag-nodes { display: flex; flex-wrap: wrap; gap: .3rem; }
+.ag-nodes span { background: #eeecf7; color: var(--violet); border-radius: 999px; padding: .1rem .5rem; font-size: .78rem; }
+.ag-fig figcaption { font-size: .88rem; color: var(--muted); max-width: 72ch; }
+@media (max-width: 880px) {
+  .ag-flow { grid-template-columns: 1fr; gap: 1rem; }
+  .ag-step:not(:last-child)::after { top: auto; bottom: -1rem; right: auto; left: 1.5rem; width: 0; height: 1rem; border-top: 0; border-left: 2px solid #a29cc4; }
+}
